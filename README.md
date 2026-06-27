@@ -18,10 +18,10 @@ npm install
 npm run dev
 ```
 
-打开 `http://127.0.0.1:5173/`。
+打开 `http://127.0.0.1:5173/index.dev.html`。
 
-演示状态可打开 `http://127.0.0.1:5173/?demo=1`，使用的是非真实身份信息的示例图。
+演示状态可打开 `http://127.0.0.1:5173/index.dev.html?demo=1`，使用的是非真实身份信息的示例图。
 
 ## 发布
 
-仓库内已包含 GitHub Pages 工作流。推送到 GitHub 后，在仓库 Settings -> Pages 中选择 GitHub Actions，即可由工作流发布静态页面。
+当前仓库兼容 GitHub Pages 的 `main / root` 发布方式。每次修改源码后运行 `npm run build`，脚本会自动把 `dist/index.html` 和 `dist/assets` 同步到仓库根目录。
